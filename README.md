@@ -1,157 +1,80 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=36&pause=900&color=5BCDEC&center=true&vCenter=true&width=700&height=70&lines=Morobang+Tshigidimisa" />
+# Morobang Tshigidimisa
+
+**Data Engineer & Data Scientist · AWS Certified Data Engineer – Associate**
+
+📍 Pretoria, South Africa &nbsp;·&nbsp; Honours in Computer Science &nbsp;·&nbsp; 🟢 Open to Data Engineering & Data Science roles
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=5BCDEC&center=true&vCenter=true&width=650&height=45&lines=Data+Engineer;Data+Scientist;AWS+Certified+%C3%972;ML+Practitioner;ETL+Pipeline+Builder;SQL+%26+Python;Cloud+Data+Engineer;Honours+in+Computer+Science;Open+to+Opportunities" />
-
-<br/><br/>
-
-📍 Pretoria, South Africa &nbsp;·&nbsp; Data Engineer & Data Scientist &nbsp;·&nbsp; AWS Certified ×2 &nbsp;·&nbsp; 🟢 Open to Opportunities
-
-<br/><br/>
-
-<a href="https://morobangtshigidimisa.vercel.app">
-  <img src="https://img.shields.io/badge/Portfolio-Explore-5BCDEC?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/morobang-tshigidimisa-84172b26b/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:morobangtshigidimisa@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
+<a href="https://morobangtshigidimisa.vercel.app"><img src="https://img.shields.io/badge/Portfolio-5BCDEC?style=flat&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/morobang-tshigidimisa-84172b26b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:morobangtshigidimisa@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/Morobang/AWS-Cloud-Notes-Certifications"><img src="https://img.shields.io/badge/AWS_Certifications-232F3E?style=flat&logo=amazonwebservices&logoColor=white" alt="AWS Certifications"/></a>
 
 </div>
 
 ---
 
-## Who I Am
+## About
 
-I fell in love with data through mathematics — the moment I realised that the right query,
-like the right equation, can cut through noise and actually *answers* something.
+I build end-to-end data systems: ingestion from APIs, orchestrated ELT into layered
+warehouses, data quality checks and CI, and ML models on top where they add value.
 
-That foundation led me through an Honours in Computer Science and a BSc in Mathematical
-Science at the University of Limpopo, into cloud engineering, machine learning, and
-production data systems.
-
-I hold two AWS certifications (Cloud Practitioner + Data Engineer – Associate) and five AWS
-Partner credentials. My work spans the full data stack: cloud-based ETL pipelines, fraud
-detection and risk scoring systems using XGBoost and LightGBM, document intelligence
-pipelines using Azure AI, predictive depreciation models, and full-stack applications
-serving real users.
-
-I'm based in Pretoria, South Africa, actively looking for a Data Engineer or Data Scientist
-role. I don't wait to be taught — if there's a gap between where I am and where I need to
-be, that's a schedule, not an excuse.
-
-> *Production-ready pipelines. ML where it drives real value. Systems built to last.*
+I came to data through mathematics (BSc Mathematical Science, Honours in Computer Science,
+University of Limpopo). My work covers Airflow and Databricks pipelines, medallion-architecture
+warehouses, credit and risk models with XGBoost and LightGBM, computer vision, and document
+intelligence with Azure AI.
 
 ---
 
-## Projects
+## Featured Projects
 
-All my projects — with live demos, source code, technical write-ups, and my 100-day
-Python and SQL learning tracks — are on my portfolio:
+| Project | What it does | Stack |
+|---|---|---|
+| **[weather-data-pipeline](https://github.com/Morobang/weather-data-pipeline)** | ELT pipeline for South African weather data from the Open-Meteo API into Bronze/Silver/Gold layers, with data quality checks and CI/CD | Airflow · Docker · PostgreSQL · SODA · pytest · GitHub Actions |
+| **[sa-banking-behaviour-pipeline](https://github.com/Morobang/sa-banking-behaviour-pipeline)** | SA retail banking transaction pipeline using a medallion architecture | Databricks · PySpark · Delta Lake |
+| **[football-data-warehouse](https://github.com/Morobang/football-data-warehouse)** | 20 years of match data across 11 countries, modelled into an analytics warehouse | Databricks · PySpark · Delta Lake · SQL |
+| **[CryptoSphere-Analytics-Platform](https://github.com/Morobang/CryptoSphere-Analytics-Platform)** | Automated platform that ingests live crypto market data and flags anomalies | Python · dbt · DuckDB · Isolation Forest · Streamlit |
+| **[loan-eligibility-predictor](https://github.com/Morobang/loan-eligibility-predictor)** | Loan approval classifier with feature engineering, model comparison and an API | scikit-learn · XGBoost · FastAPI |
+| **[car-damage-assessment](https://github.com/Morobang/car-damage-assessment)** | Image classifier for insurance car-damage assessment, served through an API | PyTorch · transfer learning · FastAPI |
 
-**[morobangtshigidimisa.vercel.app →](https://morobangtshigidimisa.vercel.app)**
+More projects, live demos and write-ups: **[morobangtshigidimisa.vercel.app](https://morobangtshigidimisa.vercel.app)**
 
 ---
 
-## ETL Pipeline Architecture
+## Pipeline Architecture
 
 <div align="center">
-  <img src="etl-pipeline.svg" alt="Animated ETL Data Pipeline" width="960"/>
-  <br/>
-  <sub>Live animated pipeline — built with pure SVG · reflects actual AWS stack in use</sub>
+  <img src="etl-pipeline.svg" alt="Diagram of an AWS ETL pipeline: sources flow through extract, transform and load into a lakehouse that feeds BI and ML" width="100%"/>
 </div>
 
 ---
 
 ## Tech Stack
 
-<div align="center">
+**Languages:** Python · SQL (T-SQL, PostgreSQL) · TypeScript
 
-### ☁️ Data Engineering & Cloud
-`AWS S3` `AWS Glue` `AWS Redshift` `AWS Lambda` `Step Functions` `Azure AI` `n8n` `ETL Pipelines` `dbt`
+**Data Engineering:** Apache Airflow · Databricks · PySpark · Delta Lake · dbt · Docker · SODA · n8n
 
-### 🤖 Machine Learning
-`Python` `scikit-learn` `XGBoost` `LightGBM` `ONNX Runtime` `MediaPipe` `OpenCV` `Pandas` `NumPy` `ARIMA` `Prophet`
+**Cloud:** AWS (S3, Glue, Redshift, Lambda, Step Functions) · Azure AI
 
-### 🗄️ Databases & Storage
-`PostgreSQL` `SQL Server` `MySQL` `Supabase` `DuckDB`
+**Machine Learning:** scikit-learn · XGBoost · LightGBM · PyTorch · OpenCV · MediaPipe · ONNX Runtime · Prophet · ARIMA
 
-### 📊 Analytics & BI
-`Power BI` `Tableau` `Jupyter` `Matplotlib` `Seaborn`
+**Databases:** PostgreSQL · SQL Server · MySQL · DuckDB · Supabase
 
-### 🌐 Dev & Deployment
-`Next.js` `TypeScript` `React` `FastAPI` `Git` `GitHub` `Vercel`
+**Analytics & BI:** Power BI · Tableau · Pandas · NumPy · Matplotlib
 
-</div>
+**Engineering:** Git · GitHub Actions · pytest · FastAPI · Streamlit · Next.js
 
 ---
 
-## GitHub Analytics
+## Certifications & Education
 
-<div align="center">
+- **AWS Certified Data Engineer – Associate** · June 2025 – 2028
+- **AWS Certified Cloud Practitioner** · Feb 2025 – 2028
+- **Honours in Computer Science** · University of Limpopo
+- **BSc Mathematical Science** · University of Limpopo
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Morobang&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=5BCDEC&text_color=ffffff&langs_count=8)](https://github.com/Morobang)
-
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Morobang&theme=github-dark-blue&hide_border=true&background=0d1117&ring=5BCDEC&fire=5BCDEC&currStreakLabel=5BCDEC" width="60%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Morobang&theme=darkhub&no-frame=true&no-bg=true&column=6&margin-w=8" width="95%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Morobang&theme=react-dark&hide_border=true&bg_color=0d1117&color=5BCDEC&line=5BCDEC&point=ffffff&area=true&area_color=5BCDEC&custom_title=Contribution%20Activity&height=250&radius=8" width="95%" />
-</div>
-
----
-
-## Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Morobang/Morobang/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Morobang/Morobang/output/github-snake.svg" />
-  <img alt="github contribution snake" src="https://raw.githubusercontent.com/Morobang/Morobang/output/github-snake.svg" />
-</picture>
-
----
-
-## Certifications
-
-- **AWS Certified Data Engineer – Associate** · June 2025 · Valid to 2028
-- **AWS Certified Cloud Practitioner** · Feb 2025 · Valid to 2028
-- **AWS Partner: Technical Accreditation** · March 2025
-- **AWS Partner: Cloud Economics Accreditation** · March 2025
-- **AWS Partner: Sales Accreditation** · March 2025
-- **Complete Data Analyst Bootcamp** · Udemy
-
----
-
-<div align="center">
-
-**Open to data engineering, data science, and analyst roles**
-
-<br/>
-
-[![View Portfolio](https://img.shields.io/badge/View_Portfolio-→-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://morobangtshigidimisa.vercel.app)
-
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=Morobang&label=Profile%20views&color=5BCDEC&style=flat-square" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:5BCDEC,50:1a2332,100:0d1117&height=80&section=footer" />
-
-</div>
+Certificates and study notes: [AWS-Cloud-Notes-Certifications](https://github.com/Morobang/AWS-Cloud-Notes-Certifications)
