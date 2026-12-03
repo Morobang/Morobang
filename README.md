@@ -1,6 +1,8 @@
 <div align="center">
 
-# Morobang Tshigidimisa
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=36&pause=900&color=5BCDEC&center=true&vCenter=true&width=700&height=70&lines=Morobang+Tshigidimisa" alt="Morobang Tshigidimisa" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=5BCDEC&center=true&vCenter=true&width=650&height=45&lines=Data+Engineer;Data+Scientist;AWS+Certified+Data+Engineer;Airflow+%C2%B7+Databricks+%C2%B7+PySpark;Open+to+Opportunities" alt="Data Engineer · Data Scientist · AWS Certified Data Engineer" />
 
 **Data Engineer & Data Scientist · AWS Certified Data Engineer – Associate**
 
@@ -29,18 +31,8 @@ intelligence with Azure AI.
 
 ---
 
-## Featured Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| **[weather-data-pipeline](https://github.com/Morobang/weather-data-pipeline)** | ELT pipeline for South African weather data from the Open-Meteo API into Bronze/Silver/Gold layers, with data quality checks and CI/CD | Airflow · Docker · PostgreSQL · SODA · pytest · GitHub Actions |
-| **[sa-banking-behaviour-pipeline](https://github.com/Morobang/sa-banking-behaviour-pipeline)** | SA retail banking transaction pipeline using a medallion architecture | Databricks · PySpark · Delta Lake |
-| **[football-data-warehouse](https://github.com/Morobang/football-data-warehouse)** | 20 years of match data across 11 countries, modelled into an analytics warehouse | Databricks · PySpark · Delta Lake · SQL |
-| **[CryptoSphere-Analytics-Platform](https://github.com/Morobang/CryptoSphere-Analytics-Platform)** | Automated platform that ingests live crypto market data and flags anomalies | Python · dbt · DuckDB · Isolation Forest · Streamlit |
-| **[loan-eligibility-predictor](https://github.com/Morobang/loan-eligibility-predictor)** | Loan approval classifier with feature engineering, model comparison and an API | scikit-learn · XGBoost · FastAPI |
-| **[car-damage-assessment](https://github.com/Morobang/car-damage-assessment)** | Image classifier for insurance car-damage assessment, served through an API | PyTorch · transfer learning · FastAPI |
-
-More projects, live demos and write-ups: **[morobangtshigidimisa.vercel.app](https://morobangtshigidimisa.vercel.app)**
+My projects are pinned below. Live demos and write-ups are on my
+**[portfolio](https://morobangtshigidimisa.vercel.app)**.
 
 ---
 
@@ -78,3 +70,11 @@ More projects, live demos and write-ups: **[morobangtshigidimisa.vercel.app](htt
 - **BSc Mathematical Science** · University of Limpopo
 
 Certificates and study notes: [AWS-Cloud-Notes-Certifications](https://github.com/Morobang/AWS-Cloud-Notes-Certifications)
+
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Morobang/Morobang/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Morobang/Morobang/output/github-snake.svg" />
+  <img alt="Snake animation eating my GitHub contribution graph" src="https://raw.githubusercontent.com/Morobang/Morobang/output/github-snake.svg" />
+</picture>
